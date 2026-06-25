@@ -1,0 +1,52 @@
+[tool.poetry]
+name = "guangyapan"
+version = "0.0.0"
+description = "Python guangyapan client."
+authors = ["ChenyangGao <wosiwujm@gmail.com>"]
+license = "MIT"
+readme = "readme.md"
+homepage = "https://github.com/ChenyangGao/guangyapan"
+repository = "https://github.com/ChenyangGao/guangyapan"
+documentation = "https://guangyapan.readthedocs.io"
+keywords = ["115", "guangyapan", "client"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Development Status :: 4 - Beta",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3 :: Only",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+include = [
+    "LICENSE",
+]
+
+[tool.poetry.dependencies]
+python = "^3.12"
+errno2 = ">=0.0.5"
+http_response = ">=0.0.9"
+integer_tool = ">=0.0.6.1"
+orjson = "*"
+python-asynctools = ">=0.1.3.4"
+python-dicttools = ">=0.0.5"
+python-filewrap = ">=0.3.0"
+python-hashtools = ">=0.0.6"
+python-httpfile = ">=0.0.6"
+python-http_request = ">=0.1.7.1"
+python-iterutils = ">=0.2.10.2"
+python-property = ">=0.0.3"
+qrcode = "*"
+urllib3_future_request = ">=0.0.2"
+yarl = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[[tool.poetry.packages]]
+include = "guangyapan"
